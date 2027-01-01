@@ -34,7 +34,7 @@
   "license": "MIT",
   "dependencies": {
     "protobufjs": "^8.8.1",
-    "puppeteer": "^25.16.0"
+    "puppeteer": "^26.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
